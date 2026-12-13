@@ -58,9 +58,10 @@ Secondary GitHub (Dead): https://github.com/1337Nirflector/
 <div>
   <img src="https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6?logo=msazure&logoColor=white" alt="Microsoft Azure">
   <img src="https://custom-icon-badges.demolab.com/badge/Microsoft%20Foundry-2822AD?logo=microsoft-foundry&logoColor=fff" alt="Microsoft Foundry">
-  <img src="https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff" alt="Terraform">
+<img src="https://img.shields.io/badge/STACKIT-0A1E2D?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOC4zODUzIDExLjMzMkwxMy4zNjYyIDM0Ljg1MDNIMjUuOTE0TDI4LjYxNTkgMjIuMTk4NUg1Ny42ODI4TDYwIDExLjMzMkgxOC4zODUzWk0zOC4xOTY5IDI4Ljk4MjRMMzUuNDgxNCA0MS43MDY3SDYuMzE3MjFMNCA1Mi41NzMxSDQ1LjcwOTdMNTAuNzQ0NyAyOC45ODI0SDM4LjE5NjlaIi8%2BPC9zdmc%2B" alt="STACKIT">  <img src="https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff" alt="Terraform">
   <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff" alt="Docker">
   <img src="https://img.shields.io/badge/Backstage-9BF0E1?logo=backstage&logoColor=000" alt="Backstage">
+  <br>
   <img src="https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=black" alt="Jenkins">
   <img src="https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=fff" alt="GitLab">
   <img src="https://custom-icon-badges.demolab.com/badge/Canva-%2300C4CC.svg?&logo=canva&logoColor=white" alt="Canva">
